@@ -1,0 +1,112 @@
+{
+  "stats": {
+    "all": {
+      "methods": {
+        "digits": {
+          "miss": 0,
+          "ties": 0,
+          "time": 0.27048015873015874,
+          "wins_flat": 15
+        },
+        "early": {
+          "miss": 0,
+          "ties": 9,
+          "time": 0.24221706349206348,
+          "wins_flat": 7
+        },
+        "flat": {
+          "miss": 0,
+          "ties": 16,
+          "time": 0.2419777777777778,
+          "wins_flat": 0
+        },
+        "list": {
+          "miss": 0,
+          "ties": 9,
+          "time": 0.24221706349206348,
+          "wins_flat": 7
+        },
+        "prior": {
+          "miss": 0,
+          "ties": 9,
+          "time": 0.24221706349206348,
+          "wins_flat": 7
+        },
+        "tree": {
+          "miss": 0,
+          "ties": 0,
+          "time": 0.19375992063492065,
+          "wins_flat": 5
+        },
+        "verify": {
+          "miss": 0,
+          "ties": 0,
+          "time": 0.27446944444444443,
+          "wins_flat": 15
+        },
+        "whole": {
+          "miss": 0,
+          "ties": 9,
+          "time": 0.24221706349206348,
+          "wins_flat": 7
+        }
+      },
+      "n": 16,
+      "slots": 222600
+    },
+    "thin": {
+      "methods": {
+        "digits": {
+          "miss": 11,
+          "ties": 10,
+          "time": 0.9784761904761904,
+          "wins_flat": 2
+        },
+        "early": {
+          "miss": 0,
+          "ties": 0,
+          "time": 0.38042857142857145,
+          "wins_flat": 0
+        },
+        "flat": {
+          "miss": 13,
+          "ties": 16,
+          "time": 0.9908452380952381,
+          "wins_flat": 0
+        },
+        "list": {
+          "miss": 0,
+          "ties": 0,
+          "time": 0.37439285714285714,
+          "wins_flat": 0
+        },
+        "prior": {
+          "miss": 0,
+          "ties": 0,
+          "time": 0.37439285714285714,
+          "wins_flat": 0
+        },
+        "tree": {
+          "miss": 0,
+          "ties": 0,
+          "time": 0.19688492063492063,
+          "wins_flat": 0
+        },
+        "verify": {
+          "miss": 0,
+          "ties": 0,
+          "time": 0.3743214285714286,
+          "wins_flat": 0
+        },
+        "whole": {
+          "miss": 0,
+          "ties": 0,
+          "time": 0.37439285714285714,
+          "wins_flat": 0
+        }
+      },
+      "n": 16,
+      "slots": 22260
+    }
+  }
+}

@@ -1,0 +1,24 @@
+\documentclass[tikz,border=3pt]{standalone}
+\input{plotsetup}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[common,xmode=log,xmin=.84,xmax=24,xtick={1,2,5,10,20},xticklabels={1,2,5,10,20},
+ymin=-1.3,ymax=17.45,ytick={0,4,8,12,16},xlabel={Sampling stride},ylabel={Groups completed},
+legend pos=south west]
+\addplot[base] table[x=k,y=whole_count,col sep=comma]{radio.csv};
+\addlegendentry{Whole}
+\addplot[second] table[x=k,y=flat_count,col sep=comma]{radio.csv};
+\addlegendentry{Flat}
+\end{axis}
+\begin{axis}[common,at={(8.25cm,0)},anchor=south west,xmode=log,xmin=.84,xmax=24,
+xtick={1,2,5,10,20},xticklabels={1,2,5,10,20},ymin=0,ymax=1.08,
+ytick={0,.2,.4,.6,.8,1},xlabel={Sampling stride},ylabel={Mean fraction $T/H$},legend pos=north west]
+\addplot[base] table[x=k,y=whole,col sep=comma]{radio.csv};
+\addlegendentry{Whole}
+\addplot[second] table[x=k,y=flat,col sep=comma]{radio.csv};
+\addlegendentry{Flat}
+\addplot[third] table[x=k,y=tree,col sep=comma]{radio.csv};
+\addlegendentry{Tree}
+\end{axis}
+\end{tikzpicture}
+\end{document}

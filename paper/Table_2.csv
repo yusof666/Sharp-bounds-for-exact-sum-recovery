@@ -1,0 +1,5 @@
+site,earlier_day,later_day,groups,attempts,delivered,off_cycle,whole_off_cycle,flat_off_cycle,whole_percent,flat_percent,tree_percent
+Grenoble,20,28,5,7000,6988,34,34,10,42.84,100.07,21.70
+Lille,17,26,5,7000,6982,35,35,5,28.13,100.07,13.13
+Saclay,18,25,1,1400,1400,7,7,0,27.07,100.07,12.79
+Strasbourg,22,30,5,6860,6799,34,34,12,30.43,100.07,16.81

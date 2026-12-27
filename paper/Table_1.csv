@@ -1,0 +1,4 @@
+service_and_bound,w21,w22,w23,w24,w25
+"Fair service, exact cost",21,21,21,21,21
+"Sweeps, lower bound",4,3,2,1,0
+"Sweeps, upper bound",17,3,2,1,0

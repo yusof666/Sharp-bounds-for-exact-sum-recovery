@@ -1,0 +1,21 @@
+\documentclass[tikz,border=3pt]{standalone}
+\input{plotsetup}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[common,xmin=0,xmax=26,xtick={1,4,8,12,16,20,24},ymin=-.13,ymax=1.2,ytick={0,1},
+xlabel={Sweep $k$},ylabel={Residue in units of $2^{23}$},
+title={\small (a) Binary modulus $2^{24}$},title style={yshift=-1mm}]
+\addplot[const plot,navy,line width=1.15pt] table[x=k,y=binary,col sep=comma]{depth.csv};
+\addplot[const plot,verm,dashed,line width=1.05pt] table[x=k,y=binary,col sep=comma]{depth.csv};
+
+\end{axis}
+\begin{axis}[common,at={(8.25cm,0)},anchor=south west,xmin=0,xmax=26,xtick={1,4,8,12,16,20,24},ymin=-125,ymax=125,
+ytick={-108,-72,-36,0,36,72,108},xlabel={Sweep $k$},ylabel={Centered residue},
+title={\small (b) Prime modulus $2097143$},title style={yshift=-1mm},legend pos=north west]
+\addplot[const plot,navy,line width=1.12pt] table[x=k,y=positive,col sep=comma]{depth.csv};
+\addlegendentry{$S=524288$}
+\addplot[const plot,verm,dashed,line width=1.05pt] table[x=k,y=negative,col sep=comma]{depth.csv};
+\addlegendentry{$S=-524288$}
+\end{axis}
+\end{tikzpicture}
+\end{document}

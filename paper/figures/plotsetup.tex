@@ -1,0 +1,20 @@
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\pgfplotsset{compat=1.18}
+\definecolor{navy}{RGB}{0,74,163}
+\definecolor{verm}{RGB}{183,57,18}
+\definecolor{green}{RGB}{0,112,88}
+\pgfplotsset{
+ common/.style={width=61.5mm,height=38mm,scale only axis,
+ tick align=inside,tick pos=both,axis line style={black,line width=.43pt},
+ tick style={black,line width=.42pt},major tick length=2.4pt,
+ every axis label/.style={font=\small},tick label style={font=\footnotesize},
+ legend style={font=\footnotesize,inner sep=2.4pt,draw=black!55,
+ fill=white,legend cell align=left,row sep=0.5pt},legend image post style={scale=.8},
+ clip marker paths=false},
+ base/.style={navy,solid,line width=.95pt,mark=*,mark size=1.6pt},
+ second/.style={verm,dashed,line width=.9pt,mark=square,mark options={solid},mark size=2.35pt},
+ third/.style={green,dash pattern=on 4pt off 2pt on 1pt off 2pt,line width=.95pt,mark=triangle*,mark size=2.05pt}
+}

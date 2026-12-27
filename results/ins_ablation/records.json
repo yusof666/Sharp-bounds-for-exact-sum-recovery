@@ -1,0 +1,996 @@
+{
+  "all": [
+    [
+      "lille",
+      {
+        "control": "645299702e2a0bd083d4bff1ae407f8b100f5eb214549791158f0858e1b17107",
+        "first": [
+          3302,
+          3402,
+          3302,
+          3357,
+          3838,
+          4161,
+          4159,
+          4640,
+          5563,
+          5561
+        ],
+        "last": {
+          "digits": 5575,
+          "early": 5564,
+          "flat": 5563,
+          "list": 5564,
+          "prior": 5564,
+          "reach": 3503,
+          "tree": 3902,
+          "verify": 5576,
+          "whole": 5564
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "lille",
+      {
+        "control": "407b8b378185069444f7d2c2454db8c47f48f8f3a0b09c0608587b4525c8088b",
+        "first": [
+          3001,
+          3501,
+          4002,
+          3001,
+          4623,
+          4624,
+          4625,
+          4626,
+          4983,
+          4984
+        ],
+        "last": {
+          "digits": 5000,
+          "early": 4992,
+          "flat": 4984,
+          "list": 4992,
+          "prior": 4992,
+          "reach": 2904,
+          "tree": 2904,
+          "verify": 5904,
+          "whole": 4992
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "lille",
+      {
+        "control": "511c33a0c27bef91b596986f8686a341e57d66bb9706d1d1388a6194221dd2d3",
+        "first": [
+          2102,
+          2102,
+          3201,
+          2902,
+          2702,
+          2164,
+          4223,
+          4224,
+          4225,
+          4226
+        ],
+        "last": {
+          "digits": 4250,
+          "early": 4226,
+          "flat": 4226,
+          "list": 4226,
+          "prior": 4226,
+          "reach": 2204,
+          "tree": 2206,
+          "verify": 4250,
+          "whole": 4226
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "lille",
+      {
+        "control": "f75a42b77e0e9134e1db32a4f67b56bb89fe27f42d445ed9c2286df86de19a6f",
+        "first": [
+          1905,
+          1905,
+          1906,
+          2967,
+          2968,
+          2969,
+          2970,
+          2971,
+          2964,
+          3242
+        ],
+        "last": {
+          "digits": 3903,
+          "early": 3244,
+          "flat": 3242,
+          "list": 3244,
+          "prior": 3244,
+          "reach": 1908,
+          "tree": 1908,
+          "verify": 4204,
+          "whole": 3244
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "lille",
+      {
+        "control": "f88bf5f7cdd8968cfe6e13d60e49008aab64f9cd2c71fe4437e1712275d01c6e",
+        "first": [
+          2301,
+          2203,
+          2203,
+          2758,
+          2261,
+          2842,
+          3062,
+          3060,
+          3662,
+          3663
+        ],
+        "last": {
+          "digits": 3675,
+          "early": 3663,
+          "flat": 3663,
+          "list": 3663,
+          "prior": 3663,
+          "reach": 3603,
+          "tree": 4602,
+          "verify": 3675,
+          "whole": 3663
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "saclay",
+      {
+        "control": "6f0fdf329a8d08a84050e1cc2ce5e15b9c635722e85d7dd2e306b2db850a43ae",
+        "first": [
+          1709,
+          1701,
+          1701,
+          2782,
+          2783,
+          2784,
+          2785,
+          2786,
+          2787,
+          2788
+        ],
+        "last": {
+          "digits": 3724,
+          "early": 2797,
+          "flat": 2788,
+          "list": 2797,
+          "prior": 2797,
+          "reach": 1709,
+          "tree": 1709,
+          "verify": 3709,
+          "whole": 2797
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "strasbourg",
+      {
+        "control": "1e52092adcd9c727374b624dc9c50916eb1c96ee28302d5fd3614a11ca106989",
+        "first": [
+          2701,
+          2801,
+          3802,
+          3702,
+          2701,
+          4183,
+          4184,
+          4059,
+          4940,
+          5342
+        ],
+        "last": {
+          "digits": 5350,
+          "early": 5346,
+          "flat": 5342,
+          "list": 5346,
+          "prior": 5346,
+          "reach": 3302,
+          "tree": 3302,
+          "verify": 5354,
+          "whole": 5346
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "strasbourg",
+      {
+        "control": "6cd00f96ead6fa47dacb0c2543d43c83ad553c231748b3dedbe52ebe3de08595",
+        "first": [
+          1301,
+          1803,
+          1204,
+          1204,
+          1862,
+          2225,
+          2226,
+          2227,
+          2228,
+          2642
+        ],
+        "last": {
+          "digits": 2650,
+          "early": 2642,
+          "flat": 2642,
+          "list": 2642,
+          "prior": 2642,
+          "reach": 2602,
+          "tree": 3602,
+          "verify": 2650,
+          "whole": 2642
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "strasbourg",
+      {
+        "control": "2d6c542d37d12c3cd8bf94d8cf57fa7d1c7a74c0a9abb1ecee044ea4aeef99ae",
+        "first": [
+          1503,
+          1503,
+          1802,
+          1902,
+          1562,
+          2903,
+          2904,
+          2905,
+          2061,
+          2342
+        ],
+        "last": {
+          "digits": 2925,
+          "early": 2905,
+          "flat": 2905,
+          "list": 2905,
+          "prior": 2905,
+          "reach": 2302,
+          "tree": 4302,
+          "verify": 2925,
+          "whole": 2905
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "strasbourg",
+      {
+        "control": "5cdd0e8a40d9a5dc1b1d667b68560ce74cbb0b425e42a6f25a46d52db92e6355",
+        "first": [
+          1709,
+          2301,
+          2402,
+          1709,
+          3503,
+          2599,
+          3505,
+          1771,
+          3140,
+          3242
+        ],
+        "last": {
+          "digits": 4210,
+          "early": 3510,
+          "flat": 3505,
+          "list": 3510,
+          "prior": 3510,
+          "reach": 3202,
+          "tree": 3401,
+          "verify": 4210,
+          "whole": 3510
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "strasbourg",
+      {
+        "control": "7ffdfc8c5bfe639808660b0db47325c6fd9a5309ee4671807627b087adf93bf7",
+        "first": [
+          1601,
+          1102,
+          1102,
+          1762,
+          1198,
+          1199,
+          1200,
+          2140,
+          1440
+        ],
+        "last": {
+          "digits": 2308,
+          "early": 2140,
+          "flat": 2140,
+          "list": 2140,
+          "prior": 2140,
+          "reach": 2102,
+          "tree": 2302,
+          "verify": 2308,
+          "whole": 2140
+        },
+        "n": 9,
+        "slots": 12600
+      }
+    ],
+    [
+      "grenoble",
+      {
+        "control": "7a194ca7e6b65d4e99dbaf7f8fbbe0be612bf8e930a481f54b24fcbcf6ca4c1b",
+        "first": [
+          1709,
+          1701,
+          1701,
+          2791,
+          2783,
+          2784,
+          2785,
+          2786,
+          2787,
+          2788
+        ],
+        "last": {
+          "digits": 3727,
+          "early": 2793,
+          "flat": 2791,
+          "list": 2793,
+          "prior": 2793,
+          "reach": 1709,
+          "tree": 1709,
+          "verify": 3709,
+          "whole": 2793
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "grenoble",
+      {
+        "control": "06cb952e9447e0eaf4fc1d952f16472f97963a09cc1deb05b412e7b9f108d158",
+        "first": [
+          1701,
+          1802,
+          1701,
+          1759,
+          1983,
+          1984,
+          2140,
+          2682,
+          2683,
+          2684
+        ],
+        "last": {
+          "digits": 2700,
+          "early": 2684,
+          "flat": 2684,
+          "list": 2684,
+          "prior": 2684,
+          "reach": 2604,
+          "tree": 2604,
+          "verify": 2700,
+          "whole": 2684
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "grenoble",
+      {
+        "control": "a6c9db340b458927162f3e86cfbe36debe85b78c74d8b5091c0bb163c9eebd2d",
+        "first": [
+          1703,
+          1703,
+          1704,
+          2719,
+          2726,
+          2727,
+          2728,
+          3140,
+          3440,
+          4342
+        ],
+        "last": {
+          "digits": 4320,
+          "early": 4342,
+          "flat": 4342,
+          "list": 4342,
+          "prior": 4342,
+          "reach": 3302,
+          "tree": 3302,
+          "verify": 4320,
+          "whole": 4342
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "grenoble",
+      {
+        "control": "9c4f71aa4ca6cf893cc368b05d46ed64d4c3fb04035971702f332ba18d89830e",
+        "first": [
+          1501,
+          1501,
+          2002,
+          1598,
+          2504,
+          2505,
+          2083,
+          2084,
+          2263,
+          2261
+        ],
+        "last": {
+          "digits": 3215,
+          "early": 2505,
+          "flat": 2505,
+          "list": 2505,
+          "prior": 2505,
+          "reach": 2203,
+          "tree": 2203,
+          "verify": 3215,
+          "whole": 2505
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ],
+    [
+      "grenoble",
+      {
+        "control": "452dc4a841a2fa3cbd4502a8bbcec3175ef37ac253f5ceca07a106895f64dcde",
+        "first": [
+          1801,
+          2202,
+          1501,
+          1501,
+          2261,
+          1559,
+          2460,
+          2458,
+          3042,
+          2742
+        ],
+        "last": {
+          "digits": 3050,
+          "early": 3042,
+          "flat": 3042,
+          "list": 3042,
+          "prior": 3042,
+          "reach": 3002,
+          "tree": 3203,
+          "verify": 3050,
+          "whole": 3042
+        },
+        "n": 10,
+        "slots": 14000
+      }
+    ]
+  ],
+  "thin": [
+    [
+      "lille",
+      {
+        "control": "2d48be731c8cf1063572373f7d32de3cc1b23eb28feb02db29e996b291689c9a",
+        "first": [
+          332,
+          342,
+          332,
+          837,
+          1188,
+          1401,
+          1401,
+          1401,
+          1401,
+          1401
+        ],
+        "last": {
+          "digits": 1401,
+          "early": 755,
+          "flat": 1401,
+          "list": 755,
+          "prior": 755,
+          "reach": 353,
+          "tree": 392,
+          "verify": 755,
+          "whole": 755
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "lille",
+      {
+        "control": "dfc87e1656ce0bc44ea7169319647e8e1b3370695134fa2fbe29a1ecc899a4d0",
+        "first": [
+          301,
+          351,
+          402,
+          301,
+          1401,
+          1401,
+          1401,
+          1401,
+          1293,
+          1294
+        ],
+        "last": {
+          "digits": 1401,
+          "early": 863,
+          "flat": 1401,
+          "list": 694,
+          "prior": 694,
+          "reach": 294,
+          "tree": 294,
+          "verify": 694,
+          "whole": 694
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "lille",
+      {
+        "control": "e6654ffd91531c8f719101a3f09f1628e5137692b6987099f2f97f3b6917825d",
+        "first": [
+          212,
+          212,
+          321,
+          292,
+          272,
+          814,
+          1401,
+          1401,
+          1401,
+          1401
+        ],
+        "last": {
+          "digits": 1401,
+          "early": 726,
+          "flat": 1401,
+          "list": 726,
+          "prior": 726,
+          "reach": 224,
+          "tree": 226,
+          "verify": 728,
+          "whole": 726
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "lille",
+      {
+        "control": "1221fe1fbab8feb831265d4c0dad619e9a3347f2b249a551aa168a7d796846f0",
+        "first": [
+          197,
+          197,
+          198,
+          1401,
+          1401,
+          1401,
+          1401,
+          1401,
+          1401,
+          1401
+        ],
+        "last": {
+          "digits": 1401,
+          "early": 424,
+          "flat": 1401,
+          "list": 424,
+          "prior": 424,
+          "reach": 198,
+          "tree": 198,
+          "verify": 424,
+          "whole": 424
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "lille",
+      {
+        "control": "e40305935940f53c5e0375c01025b192f2105b02b73eab88feff56d17c0f3d19",
+        "first": [
+          231,
+          223,
+          223,
+          778,
+          821,
+          1182,
+          1401,
+          1401,
+          1401,
+          1401
+        ],
+        "last": {
+          "digits": 1269,
+          "early": 566,
+          "flat": 1401,
+          "list": 566,
+          "prior": 566,
+          "reach": 363,
+          "tree": 462,
+          "verify": 566,
+          "whole": 566
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "saclay",
+      {
+        "control": "7d2bceb270e25cc44a0c60453158332cdddbf98b837a37d5a369fe376191b284",
+        "first": [
+          179,
+          171,
+          171,
+          1401,
+          1401,
+          1401,
+          1401,
+          1401,
+          1401,
+          1401
+        ],
+        "last": {
+          "digits": 1401,
+          "early": 379,
+          "flat": 1401,
+          "list": 379,
+          "prior": 379,
+          "reach": 179,
+          "tree": 179,
+          "verify": 379,
+          "whole": 379
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "strasbourg",
+      {
+        "control": "46c81550f5a0c0afe5c506a6e09362096718e8afd73f611dff75319e6b819de5",
+        "first": [
+          271,
+          281,
+          382,
+          372,
+          271,
+          1401,
+          1218,
+          909,
+          1398,
+          1401
+        ],
+        "last": {
+          "digits": 1401,
+          "early": 1036,
+          "flat": 1401,
+          "list": 1036,
+          "prior": 1036,
+          "reach": 332,
+          "tree": 332,
+          "verify": 1036,
+          "whole": 1036
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "strasbourg",
+      {
+        "control": "eb068059acb666e9b838e2f7c5a2618745343ebc99e5c34174cf8b06d7f878a9",
+        "first": [
+          131,
+          183,
+          124,
+          124,
+          689,
+          1325,
+          1326,
+          1327,
+          1328,
+          1162
+        ],
+        "last": {
+          "digits": 1401,
+          "early": 464,
+          "flat": 1328,
+          "list": 464,
+          "prior": 464,
+          "reach": 262,
+          "tree": 362,
+          "verify": 464,
+          "whole": 464
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "strasbourg",
+      {
+        "control": "918e17e889beb89c6818af46dfa8ca36d416ba0378cec1b94556e967722b8294",
+        "first": [
+          153,
+          153,
+          182,
+          192,
+          752,
+          1193,
+          1194,
+          1200,
+          804,
+          1232
+        ],
+        "last": {
+          "digits": 1400,
+          "early": 534,
+          "flat": 1232,
+          "list": 534,
+          "prior": 534,
+          "reach": 232,
+          "tree": 432,
+          "verify": 534,
+          "whole": 534
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "strasbourg",
+      {
+        "control": "63904d2ad02c1e3c9050395c2965abf546c2b5902342fc0ea0cb88cafbd3c5a6",
+        "first": [
+          173,
+          231,
+          242,
+          173,
+          1253,
+          1159,
+          1255,
+          775,
+          1401,
+          1401
+        ],
+        "last": {
+          "digits": 1401,
+          "early": 524,
+          "flat": 1401,
+          "list": 524,
+          "prior": 524,
+          "reach": 322,
+          "tree": 341,
+          "verify": 524,
+          "whole": 524
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "strasbourg",
+      {
+        "control": "f4b3bb925844e90ef0409d1eeeac3e9208483113c7745cf0d653daa428d7a301",
+        "first": [
+          161,
+          112,
+          112,
+          629,
+          928,
+          929,
+          1020,
+          940,
+          1230
+        ],
+        "last": {
+          "digits": 1200,
+          "early": 324,
+          "flat": 1230,
+          "list": 324,
+          "prior": 324,
+          "reach": 212,
+          "tree": 232,
+          "verify": 324,
+          "whole": 324
+        },
+        "n": 9,
+        "slots": 1260
+      }
+    ],
+    [
+      "grenoble",
+      {
+        "control": "ab60e5e68e972fbef7c99c27b9b4227d0d05ac8ae1d867bee7001dcf172d662a",
+        "first": [
+          179,
+          171,
+          171,
+          1401,
+          1401,
+          1401,
+          1401,
+          1401,
+          1401,
+          1401
+        ],
+        "last": {
+          "digits": 1401,
+          "early": 474,
+          "flat": 1401,
+          "list": 474,
+          "prior": 474,
+          "reach": 179,
+          "tree": 179,
+          "verify": 474,
+          "whole": 474
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "grenoble",
+      {
+        "control": "ddf5018f9cf1c70fea6563b20ebb2dc48eb37d23b5735d5077489a78f44f36f6",
+        "first": [
+          171,
+          182,
+          171,
+          679,
+          991,
+          992,
+          1020,
+          1401,
+          1401,
+          1401
+        ],
+        "last": {
+          "digits": 1270,
+          "early": 468,
+          "flat": 1401,
+          "list": 468,
+          "prior": 468,
+          "reach": 264,
+          "tree": 264,
+          "verify": 464,
+          "whole": 468
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "grenoble",
+      {
+        "control": "31c9d1fc7b1a1d5ef1c716533a7928b3991cb94862c9129df8e2a828b010f29c",
+        "first": [
+          173,
+          173,
+          174,
+          1279,
+          1376,
+          1377,
+          1378,
+          1401,
+          1401,
+          1401
+        ],
+        "last": {
+          "digits": 1401,
+          "early": 534,
+          "flat": 1401,
+          "list": 534,
+          "prior": 534,
+          "reach": 332,
+          "tree": 332,
+          "verify": 534,
+          "whole": 534
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "grenoble",
+      {
+        "control": "c17b1d45222c20b9285687cc37a1254fb96bc35d253890fe8167c300ddef5746",
+        "first": [
+          151,
+          151,
+          202,
+          1058,
+          1154,
+          1155,
+          1003,
+          1004,
+          1401,
+          1401
+        ],
+        "last": {
+          "digits": 1401,
+          "early": 425,
+          "flat": 1401,
+          "list": 425,
+          "prior": 425,
+          "reach": 223,
+          "tree": 223,
+          "verify": 425,
+          "whole": 425
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ],
+    [
+      "grenoble",
+      {
+        "control": "da6cd7364ecba284759c9ada965817728983f3286618598d84d6d55e925e52b9",
+        "first": [
+          181,
+          222,
+          151,
+          151,
+          821,
+          659,
+          1248,
+          1249,
+          1401,
+          1401
+        ],
+        "last": {
+          "digits": 1110,
+          "early": 604,
+          "flat": 1401,
+          "list": 604,
+          "prior": 604,
+          "reach": 302,
+          "tree": 323,
+          "verify": 604,
+          "whole": 604
+        },
+        "n": 10,
+        "slots": 1400
+      }
+    ]
+  ]
+}

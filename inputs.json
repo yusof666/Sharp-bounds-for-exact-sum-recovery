@@ -1,0 +1,50 @@
+{
+  "data/ins_followup/grenoble.gz.part": {
+    "prefix": true,
+    "sha256": "d31f797d295500306860131e45b6445fd322d88c2077815b79307fbd4356a1f5",
+    "size": 12582912,
+    "url": "https://raw.githubusercontent.com/openwsn-berkeley/mercator_data/10bf36a0d34f3e929ebab0385dc8cf1f3b72a3b0/datasets/raw/grenoble/2017.06.28-03.40.13.csv.gz"
+  },
+  "data/ins_followup/lille.gz.part": {
+    "prefix": true,
+    "sha256": "ee060dfe3c3e10003597567e476711dd96beb1ee867c6030bfcce6e6a90cdbeb",
+    "size": 12582912,
+    "url": "https://raw.githubusercontent.com/openwsn-berkeley/mercator_data/10bf36a0d34f3e929ebab0385dc8cf1f3b72a3b0/datasets/raw/lille/2017.06.26-18.27.05.csv.gz"
+  },
+  "data/ins_followup/saclay.gz.part": {
+    "prefix": true,
+    "sha256": "da00f7b6ce7de010547220b2e13a2b277e217ccde8931e501a45dd6d30cf068e",
+    "size": 12582912,
+    "url": "https://raw.githubusercontent.com/openwsn-berkeley/mercator_data/10bf36a0d34f3e929ebab0385dc8cf1f3b72a3b0/datasets/raw/saclay/2017.06.25-04.10.04.csv.gz"
+  },
+  "data/ins_followup/strasbourg.gz.part": {
+    "prefix": true,
+    "sha256": "e3ee312bc04bf02aa6c7aed98117a44e0cfcbb7ce742d4b7a08e542b3c7fbb8a",
+    "size": 12582912,
+    "url": "https://raw.githubusercontent.com/openwsn-berkeley/mercator_data/10bf36a0d34f3e929ebab0385dc8cf1f3b72a3b0/datasets/raw/strasbourg/2017.06.30-19.13.55.csv.gz"
+  },
+  "data/ins_radio/grenoble.gz.part": {
+    "prefix": true,
+    "sha256": "2660de40ade5139949debda96e74a88121934e9bf6b965d6f85b0827c0d6491d",
+    "size": 12582912,
+    "url": "https://raw.githubusercontent.com/openwsn-berkeley/mercator_data/10bf36a0d34f3e929ebab0385dc8cf1f3b72a3b0/datasets/raw/grenoble/2017.06.20-16.22.14.csv.gz"
+  },
+  "data/ins_radio/lille.gz.part": {
+    "prefix": true,
+    "sha256": "11fa9a76c09c356b3bf4ccbd9b3ea80a356ff9368481c7c9b76663abc1b8dede",
+    "size": 12582912,
+    "url": "https://raw.githubusercontent.com/openwsn-berkeley/mercator_data/10bf36a0d34f3e929ebab0385dc8cf1f3b72a3b0/datasets/raw/lille/2017.06.17-23.00.00.csv.gz"
+  },
+  "data/ins_radio/saclay.gz.part": {
+    "prefix": true,
+    "sha256": "c2cf7fbb0788b094f11e83235f03d7f8a8d10febc5c9ba27c811c441cd15c0b6",
+    "size": 12582912,
+    "url": "https://raw.githubusercontent.com/openwsn-berkeley/mercator_data/10bf36a0d34f3e929ebab0385dc8cf1f3b72a3b0/datasets/raw/saclay/2017.06.18-03.41.21.csv.gz"
+  },
+  "data/ins_radio/strasbourg.gz.part": {
+    "prefix": true,
+    "sha256": "372f6a91af8cdf53a21ba6d554fea5648e4768b2508f1f1ba0dd4085c979b300",
+    "size": 12582912,
+    "url": "https://raw.githubusercontent.com/openwsn-berkeley/mercator_data/10bf36a0d34f3e929ebab0385dc8cf1f3b72a3b0/datasets/raw/strasbourg/2017.06.22-12.01.10.csv.gz"
+  }
+}

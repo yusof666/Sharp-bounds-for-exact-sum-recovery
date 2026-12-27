@@ -1,0 +1,28 @@
+\documentclass[tikz,border=3pt]{standalone}
+\input{plotsetup}
+\begin{document}
+\begin{tikzpicture}[v/.style={draw,circle,fill=white,minimum size=5.4mm,inner sep=0pt,font=\small},
+arr/.style={-{Stealth[length=2.25mm,width=1.42mm]},line width=.88pt,navy,shorten <=.5pt,shorten >=.5pt}]
+\foreach \p/\desc in {0/{(a) Upward pass},1/{(b) Forward path},2/{(c) Reverse laps},3/{(d) Downward pass}}{
+ \begin{scope}[shift={({\p*4},0)}]
+  \node[v] (r) at (0,0) {$0$};
+  \node[v] (a) at (-1.18,-1.60) {$1$};
+  \node[v] (b) at (1.18,-1.60) {$2$};
+  \node[v] (d) at (0,1.29) {$3$};
+  \draw[line width=.55pt,black!48] (d)--(r)--(a)--(b)--(r);
+  \ifcase\p
+    \draw[arr] (d)--node[right=1.5mm,black,font=\footnotesize]{$(1,0)$}(r);
+  \or
+    \draw[arr] (a)--(b);\draw[arr] (b)--(r);
+  \or
+    \draw[arr] (r)--(b);\draw[arr] (b)--(a);\draw[arr] (a)--(r);
+    \node[font=\small] at (0,-1.03) {$\times15$};
+  \or
+    \draw[arr,verm] (r)--node[right=1.5mm,black,font=\footnotesize]{$(7,0)$}(d);
+    \draw[arr] (r)--(a);\draw[arr] (a)--(b);\draw[arr] (b)--(r);
+  \fi
+  \node[font=\small] at (0,-2.32) {\desc};
+ \end{scope}
+}
+\end{tikzpicture}
+\end{document}

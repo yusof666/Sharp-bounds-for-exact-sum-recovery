@@ -1,0 +1,6 @@
+method,random_rounds,bursty_rounds,mean_rounds,by_round_24,runs
+Verify-4,16.766,10.858,13.812,269,288
+Digits-4,42.438,38.616,40.527,0,288
+Serial,56.384,47.604,51.994,0,288
+Whole,15.856,10.666,13.261,273,288
+Tree,8.637,5.982,7.310,288,288

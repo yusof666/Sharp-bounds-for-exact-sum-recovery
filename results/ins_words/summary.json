@@ -1,0 +1,1610 @@
+{
+  "primary": {
+    "contrasts": {
+      "digits": {
+        "gain": 0.6591916154838848,
+        "lower": 0.6451964913881874,
+        "passed": true
+      },
+      "serial": {
+        "gain": 0.7343552559223755,
+        "lower": 0.7227618606153092,
+        "passed": true
+      }
+    },
+    "means": {
+      "digits": 40.527126736111114,
+      "serial": 51.99419487847222,
+      "verify": 13.81198459201389
+    },
+    "misses": {
+      "digits": 0,
+      "serial": 0,
+      "verify": 0
+    },
+    "passed": true
+  },
+  "strata": {
+    "(16, 12)": {
+      "burst": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 96
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 31.58984375,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 11.156982421875,
+            "tie": 0
+          },
+          "fast": {
+            "complete": 24,
+            "early": 23,
+            "epochs": 14.256510416666666,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 6.946614583333333,
+            "tie": 0
+          },
+          "one": {
+            "causes": {
+              "digits": 15,
+              "verified": 81
+            },
+            "complete": 24,
+            "early": 15,
+            "epochs": 16.9453125,
+            "faster": 9,
+            "fraction": 1.0,
+            "node_epochs": 6.508015950520833,
+            "tie": 15
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 3.6575520833333335,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 2.4513753255208335,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 45.349609375,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 17.1455078125,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 5.008463541666667,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 3.420166015625,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "verified": 96
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 8.970052083333334,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 5.631429036458333,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "verified": 96
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 8.918619791666666,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 5.627888997395833,
+            "tie": 22
+          }
+        },
+        "charged": 4866048,
+        "events": 147456,
+        "large_m": 44872,
+        "large_y": 531,
+        "max_m": 774,
+        "max_y": 12990373,
+        "n": 24,
+        "tree_sends": 720
+      },
+      "random": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 96
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 35.380208333333336,
+            "faster": 22,
+            "fraction": 1.0,
+            "node_epochs": 14.740559895833334,
+            "tie": 0
+          },
+          "fast": {
+            "complete": 24,
+            "early": 7,
+            "epochs": 31.205729166666668,
+            "faster": 23,
+            "fraction": 1.0,
+            "node_epochs": 13.699462890625,
+            "tie": 0
+          },
+          "one": {
+            "causes": {
+              "digits": 28,
+              "verified": 68
+            },
+            "complete": 24,
+            "early": 9,
+            "epochs": 26.595052083333332,
+            "faster": 13,
+            "fraction": 1.0,
+            "node_epochs": 10.822591145833334,
+            "tie": 9
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 5.106770833333333,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 3.7418619791666665,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 52.859375,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 29.631429036458332,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 7.696614583333333,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 5.3662109375,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "digits": 3,
+              "verified": 93
+            },
+            "complete": 24,
+            "early": 22,
+            "epochs": 15.522135416666666,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 9.45947265625,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "digits": 2,
+              "verified": 94
+            },
+            "complete": 24,
+            "early": 22,
+            "epochs": 14.888020833333334,
+            "faster": 1,
+            "fraction": 1.0,
+            "node_epochs": 9.407633463541666,
+            "tie": 20
+          }
+        },
+        "charged": 2433024,
+        "events": 73728,
+        "large_m": 3875,
+        "large_y": 0,
+        "max_m": 471,
+        "max_y": 7240577,
+        "n": 24,
+        "tree_sends": 720
+      }
+    },
+    "(16, 4)": {
+      "burst": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 288
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 38.659505208333336,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 23.710123697916668,
+            "tie": 0
+          },
+          "fast": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 7.850260416666667,
+            "faster": 11,
+            "fraction": 1.0,
+            "node_epochs": 5.195271809895833,
+            "tie": 1
+          },
+          "one": {
+            "causes": {
+              "digits": 2,
+              "verified": 286
+            },
+            "complete": 24,
+            "early": 22,
+            "epochs": 9.896484375,
+            "faster": 2,
+            "fraction": 1.0,
+            "node_epochs": 4.944580078125,
+            "tie": 22
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 4.598958333333333,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 3.1131998697916665,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 40.246744791666664,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 26.210001627604168,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 4.598958333333333,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 3.1565348307291665,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "verified": 288
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 8.23046875,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 4.824462890625,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "verified": 288
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 8.23046875,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 4.824462890625,
+            "tie": 24
+          }
+        },
+        "charged": 4866048,
+        "events": 147456,
+        "large_m": 106068,
+        "large_y": 68052,
+        "max_m": 4301,
+        "max_y": 74731306,
+        "n": 24,
+        "tree_sends": 720
+      },
+      "random": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 288
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 39.15625,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 24.404703776041668,
+            "tie": 0
+          },
+          "fast": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 9.526041666666666,
+            "faster": 9,
+            "fraction": 1.0,
+            "node_epochs": 6.348551432291667,
+            "tie": 4
+          },
+          "one": {
+            "causes": {
+              "digits": 32,
+              "verified": 256
+            },
+            "complete": 24,
+            "early": 13,
+            "epochs": 20.438802083333332,
+            "faster": 11,
+            "fraction": 1.0,
+            "node_epochs": 7.9541015625,
+            "tie": 13
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 4.829427083333333,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 3.3428548177083335,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 41.19140625,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 27.149576822916668,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 5.365885416666667,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 3.73876953125,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "verified": 288
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 9.78515625,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 5.861735026041667,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "verified": 288
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 9.78515625,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 5.861735026041667,
+            "tie": 24
+          }
+        },
+        "charged": 2433024,
+        "events": 73728,
+        "large_m": 33236,
+        "large_y": 8584,
+        "max_m": 1386,
+        "max_y": 23646990,
+        "n": 24,
+        "tree_sends": 720
+      }
+    },
+    "(16, 8)": {
+      "burst": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 192
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 33.79296875,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 16.091634114583332,
+            "tie": 0
+          },
+          "fast": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 8.472005208333334,
+            "faster": 16,
+            "fraction": 1.0,
+            "node_epochs": 5.016194661458333,
+            "tie": 5
+          },
+          "one": {
+            "causes": {
+              "digits": 15,
+              "verified": 177
+            },
+            "complete": 24,
+            "early": 15,
+            "epochs": 16.10546875,
+            "faster": 9,
+            "fraction": 1.0,
+            "node_epochs": 5.290242513020833,
+            "tie": 15
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 3.7115885416666665,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 2.4855550130208335,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 41.014973958333336,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 20.863566080729168,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 4.388020833333333,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 2.9551188151041665,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "verified": 192
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 7.393229166666667,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 4.361612955729167,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "verified": 192
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 7.393229166666667,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 4.361612955729167,
+            "tie": 24
+          }
+        },
+        "charged": 4866048,
+        "events": 147456,
+        "large_m": 82630,
+        "large_y": 4335,
+        "max_m": 1394,
+        "max_y": 20146668,
+        "n": 24,
+        "tree_sends": 720
+      },
+      "random": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 192
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 36.53125,
+            "faster": 23,
+            "fraction": 1.0,
+            "node_epochs": 18.705973307291668,
+            "tie": 0
+          },
+          "fast": {
+            "complete": 24,
+            "early": 22,
+            "epochs": 16.114583333333332,
+            "faster": 22,
+            "fraction": 1.0,
+            "node_epochs": 9.869791666666666,
+            "tie": 0
+          },
+          "one": {
+            "causes": {
+              "digits": 28,
+              "verified": 164
+            },
+            "complete": 24,
+            "early": 11,
+            "epochs": 23.213541666666668,
+            "faster": 12,
+            "fraction": 1.0,
+            "node_epochs": 8.786865234375,
+            "tie": 12
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 4.580729166666667,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 3.2769368489583335,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 45.623697916666664,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 25.616617838541668,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 6.111979166666667,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 4.323567708333333,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "digits": 3,
+              "verified": 189
+            },
+            "complete": 24,
+            "early": 23,
+            "epochs": 12.471354166666666,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 7.323486328125,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "verified": 192
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 11.002604166666666,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 7.09765625,
+            "tie": 20
+          }
+        },
+        "charged": 2433024,
+        "events": 73728,
+        "large_m": 19790,
+        "large_y": 56,
+        "max_m": 713,
+        "max_y": 9221495,
+        "n": 24,
+        "tree_sends": 720
+      }
+    },
+    "(32, 16)": {
+      "burst": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 384
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 41.277994791666664,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 20.129567464192707,
+            "tie": 0
+          },
+          "fast": {
+            "complete": 24,
+            "early": 21,
+            "epochs": 17.477864583333332,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 10.3818359375,
+            "tie": 0
+          },
+          "one": {
+            "causes": {
+              "digits": 50,
+              "verified": 334
+            },
+            "complete": 24,
+            "early": 7,
+            "epochs": 29.268880208333332,
+            "faster": 17,
+            "fraction": 1.0,
+            "node_epochs": 9.259226481119791,
+            "tie": 7
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 5.287760416666667,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 3.4970703125,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 51.887369791666664,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 29.176005045572918,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 6.4111328125,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 4.315175374348958,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "verified": 384
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 12.3740234375,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 7.65374755859375,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "verified": 384
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 12.436197916666666,
+            "faster": 3,
+            "fraction": 1.0,
+            "node_epochs": 7.652313232421875,
+            "tie": 19
+          }
+        },
+        "charged": 9732096,
+        "events": 294912,
+        "large_m": 164520,
+        "large_y": 6691,
+        "max_m": 1446,
+        "max_y": 16253476,
+        "n": 24,
+        "tree_sends": 1488
+      },
+      "random": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 384
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 46.620442708333336,
+            "faster": 23,
+            "fraction": 1.0,
+            "node_epochs": 25.4967041015625,
+            "tie": 0
+          },
+          "fast": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 57.125,
+            "faster": 23,
+            "fraction": 1.0,
+            "node_epochs": 31.82611083984375,
+            "tie": 0
+          },
+          "one": {
+            "causes": {
+              "digits": 90,
+              "verified": 294
+            },
+            "complete": 24,
+            "early": 3,
+            "epochs": 40.311848958333336,
+            "faster": 19,
+            "fraction": 1.0,
+            "node_epochs": 16.06878662109375,
+            "tie": 4
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 7.310546875,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 5.396993001302083,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 66.65950520833333,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 50.462320963541664,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 10.257161458333334,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 7.183695475260417,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "digits": 3,
+              "verified": 381
+            },
+            "complete": 24,
+            "early": 21,
+            "epochs": 20.9296875,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 13.320109049479166,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "verified": 384
+            },
+            "complete": 24,
+            "early": 23,
+            "epochs": 19.0625,
+            "faster": 5,
+            "fraction": 1.0,
+            "node_epochs": 13.221150716145834,
+            "tie": 17
+          }
+        },
+        "charged": 4866048,
+        "events": 147456,
+        "large_m": 39768,
+        "large_y": 0,
+        "max_m": 712,
+        "max_y": 8269029,
+        "n": 24,
+        "tree_sends": 1488
+      }
+    },
+    "(32, 24)": {
+      "burst": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 192
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 40.813802083333336,
+            "faster": 23,
+            "fraction": 1.0,
+            "node_epochs": 17.24359130859375,
+            "tie": 1
+          },
+          "fast": {
+            "complete": 23,
+            "early": 0,
+            "epochs": 47.578125,
+            "faster": 24,
+            "fraction": 0.9986979166666666,
+            "node_epochs": 18.915506998697918,
+            "tie": 0
+          },
+          "one": {
+            "causes": {
+              "digits": 40,
+              "verified": 152
+            },
+            "complete": 24,
+            "early": 11,
+            "epochs": 28.7646484375,
+            "faster": 12,
+            "fraction": 1.0,
+            "node_epochs": 12.459645589192709,
+            "tie": 12
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 6.172200520833333,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 4.585795084635417,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 59.605794270833336,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 35.093343098958336,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 9.470703125,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 6.719868977864583,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "digits": 1,
+              "verified": 191
+            },
+            "complete": 24,
+            "early": 23,
+            "epochs": 17.153645833333332,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 11.277170817057291,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "verified": 192
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 15.989908854166666,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 11.241994222005209,
+            "tie": 19
+          }
+        },
+        "charged": 9732096,
+        "events": 294912,
+        "large_m": 88299,
+        "large_y": 209,
+        "max_m": 771,
+        "max_y": 10308033,
+        "n": 24,
+        "tree_sends": 1488
+      },
+      "random": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 192
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 48.272786458333336,
+            "faster": 22,
+            "fraction": 1.0,
+            "node_epochs": 23.839314778645832,
+            "tie": 0
+          },
+          "fast": {
+            "complete": 9,
+            "early": 0,
+            "epochs": 85.205078125,
+            "faster": 23,
+            "fraction": 0.8684895833333334,
+            "node_epochs": 33.4244384765625,
+            "tie": 0
+          },
+          "one": {
+            "causes": {
+              "digits": 68,
+              "verified": 124
+            },
+            "complete": 24,
+            "early": 1,
+            "epochs": 45.434244791666664,
+            "faster": 20,
+            "fraction": 1.0,
+            "node_epochs": 19.912211100260418,
+            "tie": 1
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 8.895182291666666,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 7.112406412760417,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 79.611328125,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 62.942159016927086,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 14.865885416666666,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 10.588155110677084,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "digits": 4,
+              "verified": 188
+            },
+            "complete": 24,
+            "early": 12,
+            "epochs": 27.507161458333332,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 18.02789306640625,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "digits": 3,
+              "verified": 189
+            },
+            "complete": 24,
+            "early": 12,
+            "epochs": 26.009114583333332,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 17.966328938802082,
+            "tie": 20
+          }
+        },
+        "charged": 4866048,
+        "events": 147456,
+        "large_m": 7685,
+        "large_y": 0,
+        "max_m": 477,
+        "max_y": 5829791,
+        "n": 24,
+        "tree_sends": 1488
+      }
+    },
+    "(32, 8)": {
+      "burst": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 576
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 45.561197916666664,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 26.600748697916668,
+            "tie": 0
+          },
+          "fast": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 10.242838541666666,
+            "faster": 7,
+            "fraction": 1.0,
+            "node_epochs": 6.659423828125,
+            "tie": 0
+          },
+          "one": {
+            "causes": {
+              "digits": 23,
+              "verified": 553
+            },
+            "complete": 24,
+            "early": 18,
+            "epochs": 18.292643229166668,
+            "faster": 6,
+            "fraction": 1.0,
+            "node_epochs": 7.034291585286458,
+            "tie": 18
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 5.898763020833333,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 3.9460856119791665,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 47.5224609375,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 31.917256673177082,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 6.015299479166667,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 4.086669921875,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "verified": 576
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 11.028645833333334,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 6.165364583333333,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "verified": 576
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 11.028645833333334,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 6.167043050130208,
+            "tie": 24
+          }
+        },
+        "charged": 9732096,
+        "events": 294912,
+        "large_m": 211408,
+        "large_y": 115638,
+        "max_m": 4439,
+        "max_y": 53494064,
+        "n": 24,
+        "tree_sends": 1488
+      },
+      "random": {
+        "arms": {
+          "digits": {
+            "causes": {
+              "digits": 576
+            },
+            "complete": 24,
+            "early": 0,
+            "epochs": 48.669270833333336,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 29.373006184895832,
+            "tie": 0
+          },
+          "fast": {
+            "complete": 24,
+            "early": 21,
+            "epochs": 18.286458333333332,
+            "faster": 20,
+            "fraction": 1.0,
+            "node_epochs": 13.100382486979166,
+            "tie": 0
+          },
+          "one": {
+            "causes": {
+              "digits": 92,
+              "verified": 484
+            },
+            "complete": 24,
+            "early": 5,
+            "epochs": 37.31640625,
+            "faster": 19,
+            "fraction": 1.0,
+            "node_epochs": 12.542887369791666,
+            "tie": 5
+          },
+          "reach": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 6.774088541666667,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 4.696329752604167,
+            "tie": 0
+          },
+          "serial": {
+            "complete": 24,
+            "early": 0,
+            "epochs": 52.358072916666664,
+            "faster": 24,
+            "fraction": 1.0,
+            "node_epochs": 36.804829915364586,
+            "tie": 0
+          },
+          "tree": {
+            "complete": 24,
+            "early": 24,
+            "epochs": 7.52734375,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 5.3519287109375,
+            "tie": 0
+          },
+          "verify": {
+            "causes": {
+              "verified": 576
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 14.378255208333334,
+            "faster": 0,
+            "fraction": 1.0,
+            "node_epochs": 9.17816162109375,
+            "tie": 24
+          },
+          "whole": {
+            "causes": {
+              "verified": 576
+            },
+            "complete": 24,
+            "early": 24,
+            "epochs": 14.388020833333334,
+            "faster": 1,
+            "fraction": 1.0,
+            "node_epochs": 9.177449544270834,
+            "tie": 23
+          }
+        },
+        "charged": 4866048,
+        "events": 147456,
+        "large_m": 66277,
+        "large_y": 10781,
+        "max_m": 1396,
+        "max_y": 16660284,
+        "n": 24,
+        "tree_sends": 1488
+      }
+    }
+  },
+  "synthetic": {
+    "burst": {
+      "arms": {
+        "digits": {
+          "causes": {
+            "digits": 1728
+          },
+          "complete": 144,
+          "early": 0,
+          "epochs": 38.615885416666664,
+          "faster": 143,
+          "fraction": 1.0,
+          "node_epochs": 19.155441284179688,
+          "tie": 1
+        },
+        "fast": {
+          "complete": 143,
+          "early": 116,
+          "epochs": 17.64626736111111,
+          "faster": 106,
+          "fraction": 0.9997829861111112,
+          "node_epochs": 8.852474636501736,
+          "tie": 6
+        },
+        "one": {
+          "causes": {
+            "digits": 145,
+            "verified": 1583
+          },
+          "complete": 144,
+          "early": 88,
+          "epochs": 19.87890625,
+          "faster": 55,
+          "fraction": 1.0,
+          "node_epochs": 7.5826670328776045,
+          "tie": 89
+        },
+        "reach": {
+          "complete": 144,
+          "early": 144,
+          "epochs": 4.887803819444445,
+          "faster": 0,
+          "fraction": 1.0,
+          "node_epochs": 3.3465135362413196,
+          "tie": 0
+        },
+        "serial": {
+          "complete": 144,
+          "early": 0,
+          "epochs": 47.6044921875,
+          "faster": 144,
+          "fraction": 1.0,
+          "node_epochs": 26.73428005642361,
+          "tie": 0
+        },
+        "tree": {
+          "complete": 144,
+          "early": 144,
+          "epochs": 5.982096354166667,
+          "faster": 0,
+          "fraction": 1.0,
+          "node_epochs": 4.1089223225911455,
+          "tie": 0
+        },
+        "verify": {
+          "causes": {
+            "digits": 1,
+            "verified": 1727
+          },
+          "complete": 144,
+          "early": 143,
+          "epochs": 10.858344184027779,
+          "faster": 0,
+          "fraction": 1.0,
+          "node_epochs": 6.6522979736328125,
+          "tie": 144
+        },
+        "whole": {
+          "causes": {
+            "verified": 1728
+          },
+          "complete": 144,
+          "early": 144,
+          "epochs": 10.666178385416666,
+          "faster": 3,
+          "fraction": 1.0,
+          "node_epochs": 6.645885891384548,
+          "tie": 132
+        }
+      },
+      "charged": 43794432,
+      "events": 1327104,
+      "large_m": 697797,
+      "large_y": 195456,
+      "max_m": 4439,
+      "max_y": 74731306,
+      "n": 144,
+      "tree_sends": 6624
+    },
+    "plain": {
+      "arms": {
+        "digits": {
+          "causes": {
+            "digits": 1728
+          },
+          "complete": 144,
+          "early": 0,
+          "epochs": 39.853515625,
+          "faster": 140,
+          "fraction": 1.0,
+          "node_epochs": 20.16234673394097,
+          "tie": 0
+        },
+        "fast": {
+          "complete": 144,
+          "early": 114,
+          "epochs": 17.20952690972222,
+          "faster": 101,
+          "fraction": 1.0,
+          "node_epochs": 9.560621473524305,
+          "tie": 15
+        },
+        "one": {
+          "causes": {
+            "digits": 293,
+            "verified": 1435
+          },
+          "complete": 144,
+          "early": 53,
+          "epochs": 27.069661458333332,
+          "faster": 85,
+          "fraction": 1.0,
+          "node_epochs": 9.809441460503471,
+          "tie": 55
+        },
+        "reach": {
+          "complete": 144,
+          "early": 144,
+          "epochs": 5.792643229166667,
+          "faster": 0,
+          "fraction": 1.0,
+          "node_epochs": 4.243554009331597,
+          "tie": 0
+        },
+        "serial": {
+          "complete": 144,
+          "early": 0,
+          "epochs": 50.16655815972222,
+          "faster": 143,
+          "fraction": 1.0,
+          "node_epochs": 27.127716064453125,
+          "tie": 0
+        },
+        "tree": {
+          "complete": 144,
+          "early": 144,
+          "epochs": 8.135199652777779,
+          "faster": 1,
+          "fraction": 1.0,
+          "node_epochs": 5.318389892578125,
+          "tie": 0
+        },
+        "verify": {
+          "causes": {
+            "digits": 14,
+            "verified": 1714
+          },
+          "complete": 144,
+          "early": 134,
+          "epochs": 14.185438368055555,
+          "faster": 0,
+          "fraction": 1.0,
+          "node_epochs": 8.07968478732639,
+          "tie": 144
+        },
+        "whole": {
+          "causes": {
+            "digits": 1,
+            "verified": 1727
+          },
+          "complete": 144,
+          "early": 142,
+          "epochs": 12.992296006944445,
+          "faster": 6,
+          "fraction": 1.0,
+          "node_epochs": 7.988257514105903,
+          "tie": 117
+        }
+      },
+      "charged": 21897216,
+      "events": 663552,
+      "large_m": 234122,
+      "large_y": 47058,
+      "max_m": 2435,
+      "max_y": 33447045,
+      "n": 144,
+      "tree_sends": 6624
+    },
+    "random": {
+      "arms": {
+        "digits": {
+          "causes": {
+            "digits": 1728
+          },
+          "complete": 144,
+          "early": 0,
+          "epochs": 42.43836805555556,
+          "faster": 138,
+          "fraction": 1.0,
+          "node_epochs": 22.76004367404514,
+          "tie": 0
+        },
+        "fast": {
+          "complete": 129,
+          "early": 74,
+          "epochs": 36.243815104166664,
+          "faster": 120,
+          "fraction": 0.9780815972222222,
+          "node_epochs": 18.044789632161457,
+          "tie": 4
+        },
+        "one": {
+          "causes": {
+            "digits": 338,
+            "verified": 1390
+          },
+          "complete": 144,
+          "early": 42,
+          "epochs": 32.21831597222222,
+          "faster": 94,
+          "fraction": 1.0,
+          "node_epochs": 12.68124050564236,
+          "tie": 44
+        },
+        "reach": {
+          "complete": 144,
+          "early": 144,
+          "epochs": 6.249457465277778,
+          "faster": 0,
+          "fraction": 1.0,
+          "node_epochs": 4.594563802083333,
+          "tie": 0
+        },
+        "serial": {
+          "complete": 144,
+          "early": 0,
+          "epochs": 56.38389756944444,
+          "faster": 144,
+          "fraction": 1.0,
+          "node_epochs": 38.767822265625,
+          "tie": 0
+        },
+        "tree": {
+          "complete": 144,
+          "early": 144,
+          "epochs": 8.63747829861111,
+          "faster": 0,
+          "fraction": 1.0,
+          "node_epochs": 6.092054578993055,
+          "tie": 0
+        },
+        "verify": {
+          "causes": {
+            "digits": 13,
+            "verified": 1715
+          },
+          "complete": 144,
+          "early": 126,
+          "epochs": 16.765625,
+          "faster": 0,
+          "fraction": 1.0,
+          "node_epochs": 10.52847629123264,
+          "tie": 144
+        },
+        "whole": {
+          "causes": {
+            "digits": 5,
+            "verified": 1723
+          },
+          "complete": 144,
+          "early": 129,
+          "epochs": 15.855902777777779,
+          "faster": 7,
+          "fraction": 1.0,
+          "node_epochs": 10.455325656467014,
+          "tie": 124
+        }
+      },
+      "charged": 21897216,
+      "events": 663552,
+      "large_m": 170631,
+      "large_y": 19421,
+      "max_m": 1396,
+      "max_y": 23646990,
+      "n": 144,
+      "tree_sends": 6624
+    },
+    "tight": {
+      "arms": {
+        "digits": {
+          "causes": {
+            "digits": 1728
+          },
+          "complete": 144,
+          "early": 0,
+          "epochs": 38.615885416666664,
+          "faster": 102,
+          "fraction": 1.0,
+          "node_epochs": 19.155441284179688,
+          "tie": 5
+        },
+        "fast": {
+          "complete": 143,
+          "early": 116,
+          "epochs": 17.64626736111111,
+          "faster": 32,
+          "fraction": 0.9997829861111112,
+          "node_epochs": 8.852474636501736,
+          "tie": 5
+        },
+        "one": {
+          "causes": {
+            "digits": 773,
+            "verified": 955
+          },
+          "complete": 144,
+          "early": 17,
+          "epochs": 35.713107638888886,
+          "faster": 76,
+          "fraction": 1.0,
+          "node_epochs": 13.880688137478298,
+          "tie": 28
+        },
+        "reach": {
+          "complete": 144,
+          "early": 144,
+          "epochs": 4.887803819444445,
+          "faster": 0,
+          "fraction": 1.0,
+          "node_epochs": 3.3465135362413196,
+          "tie": 0
+        },
+        "serial": {
+          "complete": 144,
+          "early": 0,
+          "epochs": 47.6044921875,
+          "faster": 122,
+          "fraction": 1.0,
+          "node_epochs": 26.73428005642361,
+          "tie": 0
+        },
+        "tree": {
+          "complete": 144,
+          "early": 144,
+          "epochs": 5.982096354166667,
+          "faster": 0,
+          "fraction": 1.0,
+          "node_epochs": 4.1089223225911455,
+          "tie": 0
+        },
+        "verify": {
+          "causes": {
+            "digits": 239,
+            "verified": 1489
+          },
+          "complete": 144,
+          "early": 56,
+          "epochs": 29.89773220486111,
+          "faster": 0,
+          "fraction": 1.0,
+          "node_epochs": 10.909011840820312,
+          "tie": 144
+        },
+        "whole": {
+          "causes": {
+            "digits": 199,
+            "pending": 1,
+            "verified": 1528
+          },
+          "complete": 143,
+          "early": 66,
+          "epochs": 28.33881293402778,
+          "faster": 27,
+          "fraction": 0.9995659722222222,
+          "node_epochs": 10.642347547743055,
+          "tie": 44
+        }
+      },
+      "charged": 36274176,
+      "events": 1327104,
+      "large_m": 1063354,
+      "large_y": 883506,
+      "max_m": 4439,
+      "max_y": 74731306,
+      "n": 144,
+      "tree_sends": 6624
+    }
+  }
+}
